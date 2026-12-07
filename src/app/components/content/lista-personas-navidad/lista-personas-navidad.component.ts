@@ -354,7 +354,7 @@ export class ListaPersonasNavidadComponent implements OnInit {
       });
   }
 
-  buscarPersona() {
+  buscarPersonaFacial() {
     if (this.usuEn != null && this.usuEn.documento != "") {
       // this.listarPersonas(this.usuEn.documento);
 
